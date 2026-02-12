@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Контакты — ИП Чернов А.И.</title>
+  <meta name="description" content="Контактная информация ИП Чернов А.И. — телефон, email, форма обратной связи для заказа материалов в Минске.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <header class="site-header"><div class="container header-inner"><a class="logo" href="/">ИП Чернов А.И.</a></div></header>
+
+  <main id="main" class="container main-content">
+    <h1>Контакты</h1>
+    <p>Свяжитесь с нами для уточнения цен, наличия и доставки.</p>
+
+    <section aria-labelledby="contact-info">
+      <h2 id="contact-info">Контактная информация</h2>
+      <p>Телефон: <a href="tel:+375293908007">+375 (29) 390-80-07</a></p>
+      <p>Email: <a href="mailto:office@minsk-pesok.by">office@minsk-pesok.by</a></p>
+      <p>Район доставки: Минск и Минская область</p>
+    </section>
+
+    <section aria-labelledby="form-heading">
+      <h2 id="form-heading">Форма заказа</h2>
+      <!-- Замените FORM_ID на ваш идентификатор формы Formspree -->
+      <form id="contactForm" action="https://formspree.io/f/FORM_ID" method="POST">
+        <label for="name">Имя</label>
+        <input id="name" name="name" type="text" required>
+
+        <label for="phone">Телефон</label>
+        <input id="phone" name="phone" type="tel" required>
+
+        <label for="message">Сообщение (материал, объём, адрес)</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <input type="hidden" name="_subject" value="Заявка с сайта: доставка материалов">
+        <input type="hidden" name="_language" value="ru">
+        <input type="hidden" name="_replyto" value="">
+
+        <button type="submit" class="btn primary">Отправить</button>
+      </form>
+
+      <div id="formStatus" role="status" aria-live="polite" class="note"></div>
+
+      <p class="note">Примечание: форма отправляется через Formspree. Зарегистрируйтесь на https://formspree.io/, создайте форму и вставьте ваш FORM_ID в атрибут `action` выше.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner">Телефон: <a href="tel:+375293908007">+375 (29) 390-80-07</a></div></footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
