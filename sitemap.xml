@@ -1,21 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>/</loc>
-  </url>
-  <url>
-    <loc>/services.html</loc>
-  </url>
-  <url>
-    <loc>/about.html</loc>
-  </url>
-  <url>
-    <loc>/contact.html</loc>
-  </url>
-  <url>
-    <loc>/faq.html</loc>
-  </url>
-  <url>
-    <loc>/gallery.html</loc>
-  </url>
+  <url><loc>/</loc></url>
+  <url><loc>/services.html</loc></url>
+  <url><loc>/about.html</loc></url>
+  <url><loc>/contact.html</loc></url>
+  <url><loc>/faq.html</loc></url>
+  <url><loc>/gallery.html</loc></url>
+  
+  <!-- Service Pages -->
+  <url><loc>/dostavka-peska.html</loc></url>
+  <url><loc>/dostavka-schebnja.html</loc></url>
+  <url><loc>/dostavka-gravija.html</loc></url>
+  <url><loc>/dostavka-smesei.html</loc></url>
+  <url><loc>/torf-s-dostavkoi.html</loc></url>
+  <url><loc>/vivoz-mysora.html</loc></url>
+  <url><loc>/vivoz-snega.html</loc></url>
+  <url><loc>/arenda-samosvala.html</loc></url>
+  
+  <!-- District Pages -->
+  <url><loc>/sovetskij-rajon.html</loc></url>
+  <url><loc>/logoisk.html</loc></url>
+  <url><loc>/minsk.html</loc></url>
+  <url><loc>/zaslavl.html</loc></url>
+  <url><loc>/smolevichi.html</loc></url>
+  <url><loc>/borisov.html</loc></url>
 </urlset>
